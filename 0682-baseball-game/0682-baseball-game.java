@@ -1,0 +1,27 @@
+class Solution {
+    public int calPoints(String[] arr) {
+        Stack<Integer> st = new Stack<>();
+    for(String s : arr){
+        if(s.equals("+")){
+            int a = st.pop();
+            int b = st.peek();
+            st.push(a);
+            st.push(a+b);
+        }
+        else if(s.equals("D")){
+            st.push(st.peek() * 2);
+        }
+        else if(s.equals("C")){
+            st.pop();
+        }
+        else{
+            st.push(Integer.parseInt(s));
+        }
+    }
+    int sum = 0;
+    for(int num : st){
+        sum += num;
+    }
+    return sum;
+    }
+}
