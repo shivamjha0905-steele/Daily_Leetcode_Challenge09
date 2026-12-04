@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0876-middle-of-the-linked-list](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
+| [3884-first-matching-character-from-both-ends](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3340-check-balanced-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3340-check-balanced-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
