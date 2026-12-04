@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0200-number-of-islands) |
 | [0229-majority-element-ii](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0229-majority-element-ii) |
 | [0566-reshape-the-matrix](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0566-reshape-the-matrix) |
+| [0682-baseball-game](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0682-baseball-game) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0566-reshape-the-matrix) |
+| [0682-baseball-game](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0682-baseball-game) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3360-stone-removal-game](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3360-stone-removal-game) |
 ## Two Pointers
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0042-trapping-rain-water) |
+| [0682-baseball-game](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0682-baseball-game) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Monotonic Stack
