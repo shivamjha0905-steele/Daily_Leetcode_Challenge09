@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1748-sum-of-unique-elements) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
+| [2256-minimum-average-difference](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2256-minimum-average-difference) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2348-number-of-zero-filled-subarrays) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 ## Matrix
@@ -230,4 +231,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0215-kth-largest-element-in-an-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
