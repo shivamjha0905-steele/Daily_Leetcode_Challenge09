@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0496-next-greater-element-i) |
 | [0566-reshape-the-matrix](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0566-reshape-the-matrix) |
 | [0682-baseball-game](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0739-daily-temperatures) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1748-sum-of-unique-elements](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1748-sum-of-unique-elements) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Monotonic Stack
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0739-daily-temperatures) |
 ## Binary Search
 |  |
 | ------- |
