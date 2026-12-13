@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0566-reshape-the-matrix) |
 | [0682-baseball-game](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0844-backspace-string-compare) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3360-stone-removal-game](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3360-stone-removal-game) |
 ## Two Pointers
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0160-intersection-of-two-linked-lists) |
 | [0344-reverse-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0344-reverse-string) |
+| [0844-backspace-string-compare](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0344-reverse-string) |
+| [0844-backspace-string-compare](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -127,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2696-minimum-string-length-after-removing-substrings) |
