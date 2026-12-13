@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3340-check-balanced-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3340-check-balanced-string) |
