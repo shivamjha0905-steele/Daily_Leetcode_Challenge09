@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1748-sum-of-unique-elements](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1748-sum-of-unique-elements) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2256-minimum-average-difference](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2256-minimum-average-difference) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2390-removing-stars-from-a-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2390-removing-stars-from-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2696-minimum-string-length-after-removing-substrings) |
