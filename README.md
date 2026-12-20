@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0387-first-unique-character-in-a-string) |
 | [0844-backspace-string-compare](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0160-intersection-of-two-linked-lists) |
 | [0229-majority-element-ii](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0229-majority-element-ii) |
+| [0387-first-unique-character-in-a-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0560-subarray-sum-equals-k) |
 | [1748-sum-of-unique-elements](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1748-sum-of-unique-elements) |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0229-majority-element-ii) |
+| [0387-first-unique-character-in-a-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0387-first-unique-character-in-a-string) |
 | [1748-sum-of-unique-elements](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1748-sum-of-unique-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -271,4 +274,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0560-subarray-sum-equals-k) |
 | [2256-minimum-average-difference](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2256-minimum-average-difference) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
