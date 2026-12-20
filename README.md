@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0015-3sum) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0042-trapping-rain-water) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0189-rotate-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0189-rotate-array) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0754-reach-a-number](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0754-reach-a-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1385-find-the-distance-value-between-two-arrays) |
