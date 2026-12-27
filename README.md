@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3360-stone-removal-game](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3340-check-balanced-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3340-check-balanced-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [3360-stone-removal-game](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
