@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1748-sum-of-unique-elements) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2104-sum-of-subarray-ranges) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2256-minimum-average-difference](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2256-minimum-average-difference) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2000-reverse-prefix-of-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2390-removing-stars-from-a-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2390-removing-stars-from-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2696-minimum-string-length-after-removing-substrings) |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0560-subarray-sum-equals-k) |
 | [1748-sum-of-unique-elements](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1748-sum-of-unique-elements) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3842-toggle-light-bulbs) |
@@ -261,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0387-first-unique-character-in-a-string) |
 | [1748-sum-of-unique-elements](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1748-sum-of-unique-elements) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
