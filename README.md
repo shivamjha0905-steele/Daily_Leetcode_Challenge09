@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0387-first-unique-character-in-a-string) |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0443-string-compression](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0443-string-compression) |
 | [0844-backspace-string-compare](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0160-intersection-of-two-linked-lists) |
 | [0229-majority-element-ii](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0387-first-unique-character-in-a-string) |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0496-next-greater-element-i](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0560-subarray-sum-equals-k) |
 | [1748-sum-of-unique-elements](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1748-sum-of-unique-elements) |
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 ## Geometry
@@ -307,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0215-kth-largest-element-in-an-array) |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/shivamjha0905-steele/Daily_Leetcode_Challenge09/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 ## Quickselect
 |  |
 | ------- |
